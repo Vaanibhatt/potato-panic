@@ -29,15 +29,23 @@
     <meta name="viewport"content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
     <meta name = "viewport" content ="width=device-width, initial-scale=1.0"
   </head>
+
   <body>
     <canvas id="controllerCanvas"></canvas>
+    <script type="module">
+      import {joinRoom} from 'https://esm.run/trystero'
+    </script>
+    <script src="src/main.js"></script>
     <script src="controller.js" type="module"></script>
 
     <script src="../JoyStick-master/joy.js"></script>
 
     <div id="joyDiv" style="width:200px;height:200px;position: absolute;right:100px;bottom:410px;"></div>
     <script type = "text/javascript">
+      import { createPlayer } from "./main.js"
       var joy2 = new JoyStick('joyDiv');
+      createPlayer();
+      console.log("yeheh")
     </script>
   </body>
 </html>

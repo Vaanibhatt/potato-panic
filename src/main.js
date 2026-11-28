@@ -30,10 +30,14 @@ var qrcode = new QRCode(document.getElementById("qrcode"), {
 })
 
 
+export function createPlayer() {
+    console.log("ran")
+    new Player(100, 100)
+}
+
 render.canvas.width = window.innerWidth
 render.canvas.height = window.innerHeight
 
-let player = new Player(100, 100)
 let ground = new Ground(1000, 900, 2000, 200)
 
 
